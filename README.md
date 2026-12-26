@@ -85,6 +85,8 @@ If your papers put the day first, delete the line `PAPERLESS_DATE_ORDER=MDY` fro
 
 ## Step 1: Get the files
 
+If the machine doesn't have Docker yet, install it first with the command under [Docker](#docker).
+
 Sign in to your server from your own computer:
 
 ```bash
