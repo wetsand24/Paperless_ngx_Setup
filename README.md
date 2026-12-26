@@ -2,6 +2,8 @@
 
 These are the files and commands from my Paperless-ngx video, in the same order and with the same step numbers. I install Paperless with Docker, put it behind HTTPS, let it sort new papers and collect bills from email, and get an email before my insurance renews. Then I back everything up and restore it on a second machine.
 
+▶️ Video: https://youtu.be/4nZM5oCfD34
+
 I ran it in my lab in December 2026 with these versions:
 
 | Software | Version |
