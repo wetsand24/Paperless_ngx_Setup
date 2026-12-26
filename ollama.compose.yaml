@@ -1,0 +1,9 @@
+# Change your-newserver-ip to the IP address of the machine Ollama runs on.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    ports:
+      - "your-newserver-ip:11434:11434"
+    volumes:
+      - ./models:/root/.ollama
